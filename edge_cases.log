@@ -8183,3 +8183,8 @@
 15:41:30  INFO      ============================================================
 15:41:30  INFO      Fetching schedule for 2026-12-02 ...
 15:41:30  INFO      No Final games found for 2026-12-02 — nothing to do.
+21:25:43  INFO      ============================================================
+21:25:43  INFO      fetch_yesterday.py  |  target date: 2026-12-03
+21:25:43  INFO      ============================================================
+21:25:43  INFO      Fetching schedule for 2026-12-03 ...
+21:25:43  INFO      No Final games found for 2026-12-03 — nothing to do.
